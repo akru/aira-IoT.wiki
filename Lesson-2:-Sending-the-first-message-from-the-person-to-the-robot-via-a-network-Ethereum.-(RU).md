@@ -24,5 +24,26 @@ cd ~/AIRA/geth_node/
 ```JavaScript
 > loadScript("create.js")
 ```
+На это через некоторое время в ответ придёт сообщение вроде этого:
+```
+Contract mined! address: 0xdce2626c3f90a7b5fc26937cfea7291d078fea87 transactionHash: 0x38f397e159749d203f1e56ec6353cd8c88e64378a1d6ffd9444c718ab0b19e2a
+```
+Нам отсюда потребуется адрес нашего контракта, он стоит после `address:`, пока мы его просто куда-нибудь сохраним.
+1. Теперь нужно создать переменную и поместить в неё наш контракт:
+```JavaScript
+var contract = eth.contract(interface).at(address)
+```
+Тут вместо `interface` нужно вставить строку которую мы получили в онлайн компиляторе в пункте `GPSDestination`,  в подпункте `Interface`. Теперь эта вкладка нам будет не нужна какое-то время. Вместо `address` нужно вставить адрес нашего контракта который мы скопировали выше, при этом его нужно заключить в двойные кавычки, что бы передать его как строку, а не число.
+1. Следующей командой мы инициализируем ROS:
+```JavaScript
+contract.initROS.sendTransaction({from: eth.accounts[0], gas: 3000000})
+```
+1. Теперь запустим `aira_ros_bridge`. Для этого в соседней консоли пишем:
+```bash
+cd ~/AIRA/aira-IoT/ROS/aira_ros_bridge/
+node start.js address
+```
+Где `address` это адрес нашего контракта.
+
 
 ## Разбор примера
