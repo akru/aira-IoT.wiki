@@ -57,3 +57,4 @@ contract.setNewEstimate.sendTransaction(Longitude, Latitude, {from: eth.accounts
 #####10. Теперь можно вернуться в терминал с прослушкой `/drone_employee/target` и через некоторое вчемя увидеть там отправленные координаты.
 
 ## Разбор примера
+Теперь разберём как это работает.
