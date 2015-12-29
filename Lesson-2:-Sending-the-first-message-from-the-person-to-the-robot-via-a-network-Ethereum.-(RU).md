@@ -13,12 +13,12 @@
 1. Прежде всего мы должны запустить geth делается это про разному, в зависимости от ваших настроек. Для подробной информации читайте [wiki по geth](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts).
 1. Теперь запустим ноду ROS:
 ```bash
-roslaunch dron_ros_tutorial apm_sitl.launch
+$ roslaunch dron_ros_tutorial apm_sitl.launch
 ```
 1. Теперь нужно получить доступ к консоли geth:
 ```bash
-cd ~/AIRA/geth_node/
-./geth_attach.sh
+$ cd ~/AIRA/geth_node/
+$ ./geth_attach.sh
 ```
 1. После, уже в консоли пишем:
 ```JavaScript
@@ -40,10 +40,19 @@ contract.initROS.sendTransaction({from: eth.accounts[0], gas: 3000000})
 ```
 1. Теперь запустим `aira_ros_bridge`. Для этого в соседней консоли пишем:
 ```bash
-cd ~/AIRA/aira-IoT/ROS/aira_ros_bridge/
-node start.js address
+$ cd ~/AIRA/aira-IoT/ROS/aira_ros_bridge/
+$ node start.js address
 ```
 Где `address` это адрес нашего контракта.
-
+1. Теперь можно в ещё одном термиале прослушивать `/drone_employee/target`:
+```bash
+$ rostopic echo /dron_employee/target
+```
+1. После этого возвращаемся в `geth_attach.sh` и отправляем новую координату:
+```JavaScript
+contract.setNewEstimate.sendTransaction(Longitude, Latitude, {from: eth.accounts[0], gas: 3000000})
+```
+Где `Longitude` и `Latitude` это строки задающие широту и долготу точки назначения соответственно.
+1. Теперь можно вернуться в терминал с прослушкой `/drone_employee/target` и через некоторое вчемя увидеть там отправленные координаты.
 
 ## Разбор примера
