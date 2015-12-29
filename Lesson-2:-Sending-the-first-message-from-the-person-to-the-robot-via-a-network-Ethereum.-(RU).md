@@ -25,4 +25,4 @@ cd ~/AIRA/geth_node/
 > loadScript("create.js")
 ```
 
-## Разбор примера.
+## Разбор примера
