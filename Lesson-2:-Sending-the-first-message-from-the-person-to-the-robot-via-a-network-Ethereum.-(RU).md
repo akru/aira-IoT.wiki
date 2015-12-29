@@ -5,7 +5,7 @@ import math
 math.sin(math.pi/6)
 ```
 
-[wikipedia](www.wikipedia.com)
+[wikipedia](http://www.wikipedia.com)
 
 ```C
 #include <stdio.h>
