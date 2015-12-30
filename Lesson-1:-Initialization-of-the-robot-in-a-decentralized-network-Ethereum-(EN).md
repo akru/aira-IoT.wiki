@@ -32,7 +32,12 @@ The next step is Etereum geth installation (for more details visit <https://gith
 sudo add-apt-repository ppa:ethereum/ethereum
 ```
 ![](https://habrastorage.org/files/f3b/a0f/b92/f3ba0fb92c5b4f21bc82869d04b8cea0.png)
-Refresh the information about repository:
+Refresh the information about repositories:
 ```bash
 sudo apt-get update
 ```
+Install geth:
+```bash
+sudo apt-get install geth
+```
+![](https://habrastorage.org/files/8fa/bb8/5c2/8fabb85c29c9402fa25f30360001c6f0.png)
