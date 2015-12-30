@@ -56,4 +56,4 @@ contract.setNewEstimate.sendTransaction(Longitude, Latitude, {from: eth.accounts
 Где `Longitude` и `Latitude` это строки задающие широту и долготу точки назначения соответственно.
 #####10. Теперь можно вернуться в терминал с прослушкой `/drone_employee/target` и через некоторое вчемя увидеть там отправленные координаты.
 
-Подробный разбор кода можно посмотреть [здесь](https://github.com/aira-dao/aira-IoT/blob/devel/ROS/dron_ros_tutorial/doc/Tutorial.md).
+Подробнее о коде контракта можно почитать [здесь](https://github.com/aira-dao/aira-IoT/blob/devel/ROS/dron_ros_tutorial/doc/Tutorial.md).
