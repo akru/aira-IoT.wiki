@@ -22,3 +22,14 @@ Install next packages, all dependencies will be installed automatically:
 sudo apt-get install ros-indigo-mavros ros-indigo-rosbridge-suite
 ```
 ![](https://habrastorage.org/files/b01/37d/4e2/b0137d4e24fd49ca9b6328b11ace249a.png)
+It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:
+```bash
+echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+![](https://habrastorage.org/files/966/2d6/237/9662d6237da44a1886a24680a6341e96.png)
+The next step is Etereum geth installation (for more details visit <https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu>):
+```bash
+sudo add-apt-repository ppa:ethereum/ethereum
+```
+![](https://habrastorage.org/files/f3b/a0f/b92/f3ba0fb92c5b4f21bc82869d04b8cea0.png)
