@@ -60,3 +60,52 @@ Make a directory for a project:
 mkdir AIRA
 ```
 ![](https://habrastorage.org/files/a67/8c2/bd5/a678c2bd506e4e66ad017f9bd1b1ef7b.png)
+Download the project in this directory:
+```bash
+git clone https://github.com/aira-dao/aira-IoT
+```
+![](https://habrastorage.org/files/7b7/22a/511/7b722a51179940509f71f4570de8dc06.png)
+ROS workspace initialisation, folders structure and links:
+```bash
+mkdir -p row_ws/src
+cd row_ws/src
+ln -s ../../
+ln -s ../../aira-IoT/ROS/dron_ros_tutorial/
+ls
+```
+![](https://habrastorage.org/files/1b6/872/bdb/1b6872bdb1854cdeb0e463e244f74de7.png)
+Workspace initialisation:
+```bash
+catkin_init_workspace
+```
+![](https://habrastorage.org/files/c99/36f/5a9/c9936f5a975649699376fa00b590f49d.png)
+Package compilation:
+```bash
+cd ..
+catkin_make
+```
+![](https://habrastorage.org/files/204/1f7/14e/2041f714e7614031a4abdbe12d51ab56.png)
+Add automatic initialisation in the .bashrc file:
+```bash
+sudo echo "source ~/AIRA/ros_ws/devel/setup.bash" > ~/.bashrc
+```
+![](https://habrastorage.org/files/38c/7a8/e87/38c7a8e87c4a4efa8350dd272709fc43.png)
+Create a folder for geth:
+```bash
+mkdir ~/AIRA/geth_node
+```
+And create special folder for Ethereum contracts:
+```bash
+cd ~/AIRA/geth_node
+mkdir scripts
+```
+Create the script for work with geth
+geth_attach.sh:
+#!/bin/bash
+geth --jspath='scripts' attach
+
+and give rigths for execution:
+```bash
+chmod +x geth_attach.sh
+```
+
