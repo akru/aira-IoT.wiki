@@ -45,7 +45,7 @@ $ cd ~/AIRA/aira-IoT/ROS/aira_ros_bridge/
 $ node start.js address
 ```
 Где `address` это адрес нашего контракта.
-#####8. Теперь можно в ещё одном термиале прослушивать `/drone_employee/target`:
+#####8. Теперь в ещё одном термиале ставим слушаться `/drone_employee/target`:
 ```bash
 $ rostopic echo /dron_employee/target
 ```
