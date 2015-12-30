@@ -17,3 +17,8 @@ Make sure your Debian package index is up-to-date:
 sudo apt-get update
 ```
 ![](https://habrastorage.org/files/887/ad1/ccc/887ad1cccebf4049b3e08e836069983a.png)
+Install next packages, all dependencies will be installed automatically: 
+```bash
+sudo apt-get install ros-indigo-mavros ros-indigo-rosbridge-suite
+```
+![](https://habrastorage.org/files/b01/37d/4e2/b0137d4e24fd49ca9b6328b11ace249a.png)
