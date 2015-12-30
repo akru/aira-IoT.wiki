@@ -1,4 +1,4 @@
-this lesson helps you to prepare workspace for AIRA IoT based on Ethereum platform and ROS "Robot Operating System". Ubuntu 14.04 Trusty Tahr recommended.
+This lesson helps you to prepare workspace for AIRA IoT based on Ethereum platform and ROS "Robot Operating System". Ubuntu 14.04 Trusty Tahr recommended.
 
 At first, you need install ROS, visit the oficial wiki-page for more details <http://wiki.ros.org/indigo/Installation/Ubuntu>.
 Setup your computer to accept software from packages.ros.org. ROS Indigo ONLY supports Saucy (13.10) and Trusty (14.04) for debian packages.
@@ -32,3 +32,7 @@ The next step is Etereum geth installation (for more details visit <https://gith
 sudo add-apt-repository ppa:ethereum/ethereum
 ```
 ![](https://habrastorage.org/files/f3b/a0f/b92/f3ba0fb92c5b4f21bc82869d04b8cea0.png)
+Refresh the information about repository:
+```bash
+sudo apt-get update
+```
