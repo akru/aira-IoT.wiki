@@ -36,8 +36,27 @@ Refresh the information about repositories:
 ```bash
 sudo apt-get update
 ```
-Install geth:
+Install geth and additional packages:
 ```bash
-sudo apt-get install geth
+sudo apt-get install geth nodejs npm
 ```
 ![](https://habrastorage.org/files/8fa/bb8/5c2/8fabb85c29c9402fa25f30360001c6f0.png)
+Create a symbolic link for nodejs:
+```bash
+sudo ln -s /usr/bin/nodejs /usr/bin/node
+```
+![](https://habrastorage.org/files/fd4/8ab/f79/fd48abf790a146308b0c18743dace7c6.png)
+Install giflib-dbg, git and g++:
+```bash
+sudo apt-get install giflib-dbg git g++
+```
+Also, we need a mavproxy for python:
+```bash
+pip install --user mavproxy
+```
+![](https://habrastorage.org/files/ab9/122/5fc/ab91225fcdd343529642c7798b479c4d.png)
+Make a directory for a project:
+```bash
+mkdir AIRA
+```
+![](https://habrastorage.org/files/a67/8c2/bd5/a678c2bd506e4e66ad017f9bd1b1ef7b.png)
