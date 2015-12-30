@@ -100,10 +100,9 @@ cd ~/AIRA/geth_node
 mkdir scripts
 ```
 Create the script for work with geth
-geth_attach.sh:
-#!/bin/bash
-geth --jspath='scripts' attach
-
+```bash
+echo "#!/bin/bash geth --jspath='scripts' attach" > geth_attach.sh
+```
 and give rigths for execution:
 ```bash
 chmod +x geth_attach.sh
