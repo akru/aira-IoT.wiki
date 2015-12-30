@@ -1,7 +1,7 @@
 # Отправка первого сообщения от человека роботу через сеть Ethereum.
 
 ## Компиляция контракта
-Перед тем как работать с контрактом нам необходимо его скомпилировать. Компилировать мы будем [ROS.sol](https://github.com/aira-dao/aira-IoT/blob/master/Ethereum%20smart%20contracts/ROS.sol) и [gps-destination.sol](https://github.com/aira-dao/aira-IoT/blob/master/Ethereum%20smart%20contracts/example/gps-destination.sol). Для этого нам потребуется [онлайн компилятор](https://chriseth.github.io/browser-solidity/).
+Перед тем как работать с контрактом нам необходимо его скомпилировать. Компилировать мы будем [ROS.sol](https://github.com/aira-dao/aira-IoT/blob/master/Ethereum%20smart%20contracts/ROS.sol) и [gps-destination.sol](https://github.com/aira-dao/aira-IoT/blob/master/Ethereum%20smart%20contracts/example/gps-destination.sol). Для этого нам потребуется [онлайн компилятор Solidity](https://chriseth.github.io/browser-solidity/).
 
 ### Сначала соберём `ROS.sol`
 Для этого необходимо скопировать код контракта в область для редактирования на страничке онлайн компилятора. При этом необходимо переименовать текущую вкладку в `ROS`.
