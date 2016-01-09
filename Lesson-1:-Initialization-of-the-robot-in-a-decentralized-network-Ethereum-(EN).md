@@ -69,7 +69,6 @@ ROS workspace initialisation, folders structure and links:
 ```bash
 mkdir -p row_ws/src
 cd row_ws/src
-ln -s ../../
 ln -s ../../aira-IoT/ROS/dron_ros_tutorial/
 ls
 ```
