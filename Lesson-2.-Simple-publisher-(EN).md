@@ -23,7 +23,7 @@ contract StdString is Message {
 }
 ```
 
-Message definition contract cotaints only one member `data` with simple type `string`.
+Message definition contract contains only one member `data` with simple type `string`.
 ROS messages will be converted to `Message` contract and submitted by AIRA ROS Bridge,
 or `Message` contracts will be converted to ROS message and published to associated topics.
 
